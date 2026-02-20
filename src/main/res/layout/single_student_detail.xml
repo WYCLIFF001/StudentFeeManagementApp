@@ -1,0 +1,19 @@
+<!-- activity_main.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:gravity="center"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="24dp">
+    <EditText
+        android:id="@+id/regsummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Students Registration Number"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/CheckD"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/RegSum"
+        android:text="Check Students Details" />
+</LinearLayout>

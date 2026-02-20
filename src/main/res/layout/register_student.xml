@@ -1,0 +1,83 @@
+<!-- activity_fees_entry.xml -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="24dp">
+
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <EditText
+            android:id="@+id/studentReg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Registration Number" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Name"
+            android:layout_below="@+id/studentReg"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/etSchool"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="School"
+            android:layout_below="@+id/etName"
+            android:inputType="text" />
+        <EditText
+            android:id="@+id/etCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Course"
+            android:layout_below="@+id/etSchool"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/etYearofStudy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Year of Study"
+            android:layout_below="@+id/etGender"
+            android:inputType="text" />
+        <EditText
+            android:id="@+id/totalFees"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Total Fees"
+            android:layout_below="@+id/etYearofStudy"
+            android:inputType="numberDecimal" />
+
+        <RadioGroup
+            android:id="@+id/rgGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp">
+
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Male" />
+
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Female" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/saveBtnb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Details" />
+    </LinearLayout>
+</ScrollView>

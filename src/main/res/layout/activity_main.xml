@@ -1,0 +1,37 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:title="STUDENT FEE SYSTEM"
+        android:titleTextColor="@android:color/white"
+        android:elevation="4dp" />
+
+    <Button
+        android:id="@+id/RegisterBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registration Center"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/feesBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fee Balance Update"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/summaryBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Fee Details" />
+
+</LinearLayout>
